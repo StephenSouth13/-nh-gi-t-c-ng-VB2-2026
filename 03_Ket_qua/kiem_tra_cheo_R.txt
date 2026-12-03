@@ -1,0 +1,29 @@
+               Control Treated
+All (ESS)     972.0000    5418
+All           972.0000    5418
+Matched (ESS) 336.6072    5357
+Matched       836.0000    5357
+Unmatched     133.0000      26
+Discarded       3.0000      35
+
+Cau 3 - ATT tren ln(1+chi tieu y te), sai so chuan vung HC1:
+  Estimate Std. Error    t value   Pr(>|t|) 
+0.25750604 0.11779181 2.18611153 0.02884477 
+
+Cau 3 - ATT tren chi tieu y te (ngan DVT), sai so chuan vung HC1:
+    Estimate   Std. Error      t value     Pr(>|t|) 
+2.271357e+03 8.880066e+02 2.557816e+00 1.055678e-02 
+
+Cau 4 - DID gop, ln_profit (SE cum theo firm_id):
+  Estimate Std. Error    t value   Pr(>|t|) 
+-0.1653816  0.1172407 -1.4106155  0.1585177 
+Cau 4 - DID hieu ung co dinh DN va nam (mau can bang), ln_profit (SE cum theo firm_id):
+  Estimate Std. Error    t value   Pr(>|t|) 
+-0.2440387  0.1760224 -1.3864069  0.1660199 
+
+Cau 4 - DID gop, ln_revenue (SE cum theo firm_id):
+   Estimate  Std. Error     t value    Pr(>|t|) 
+-0.04998167  0.09929028 -0.50338930  0.61474751 
+Cau 4 - DID hieu ung co dinh DN va nam (mau can bang), ln_revenue (SE cum theo firm_id):
+  Estimate Std. Error    t value   Pr(>|t|) 
+-0.1168919  0.1333630 -0.8764947  0.3810317 

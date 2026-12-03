@@ -1,0 +1,44 @@
+chi_tieu,gia_tri
+C3 ATT ln(1+chi tiêu y tế) - raw,0.24669017946750849
+C3 ATT ln(1+chi tiêu y tế) - raw SE,0.05571798298754444
+C3 ATT ln(1+chi tiêu y tế) - nn1,0.2575060353818368
+C3 ATT ln(1+chi tiêu y tế) - nn1 SE,0.10955518099580681
+C3 ATT ln(1+chi tiêu y tế) - nn5,0.2163429175470435
+C3 ATT ln(1+chi tiêu y tế) - nn5 SE,0.09041931825621992
+C3 ATT ln(1+chi tiêu y tế) - rad,0.2020634757136568
+C3 ATT ln(1+chi tiêu y tế) - rad SE,0.08429120051550909
+C3 ATT ln(1+chi tiêu y tế) - ker,0.21120874242317011
+C3 ATT ln(1+chi tiêu y tế) - ker SE,0.07079894604669072
+C3 ATT ln(1+chi tiêu y tế) - ipw,0.25289232762406755
+C3 ATT ln(1+chi tiêu y tế) - ipw SE,0.10110789640980362
+C3 ATT chi tiêu y tế (ngàn ĐVT) - ker,2502.6092057716705
+C3 ATT có người đi khám - ker,0.1138765420937441
+C4 DID ln_profit - cột 1,-0.16538160750159028
+C4 DID ln_profit - cột 1 SE,0.11724073883140004
+C4 DID ln_profit - cột 2,-0.15353550823856985
+C4 DID ln_profit - cột 2 SE,0.11567845990222915
+C4 DID ln_profit - cột 3,-0.12414306336340925
+C4 DID ln_profit - cột 3 SE,0.11729123165695268
+C4 DID ln_profit - cột 4,-0.2440387347967597
+C4 DID ln_profit - cột 4 SE,0.17596598605018177
+C4 DID ln_profit - cột 5,-0.14176109099050152
+C4 DID ln_profit - cột 5 SE,0.16939470964804468
+C4 DID ln_revenue - cột 1,-0.0499816651726879
+C4 DID ln_revenue - cột 1 SE,0.09929028102740439
+C4 DID ln_revenue - cột 2,-0.03667759530840728
+C4 DID ln_revenue - cột 2 SE,0.09223388469228672
+C4 DID ln_revenue - cột 3,0.022161276174543554
+C4 DID ln_revenue - cột 3 SE,0.08728928274884191
+C4 DID ln_revenue - cột 4,-0.11689193248229966
+C4 DID ln_revenue - cột 4 SE,0.13332018791885605
+C4 DID ln_revenue - cột 5,-0.06746647624388286
+C4 DID ln_revenue - cột 5 SE,0.1282924474002731
+C4 PSM-DID Δln lợi nhuận - nn1,-0.12347238487030017
+C4 PSM-DID Δln doanh thu - nn1,0.017366418279731656
+C4 PSM-DID Δln lợi nhuận - nn5,-0.06720551447103236
+C4 PSM-DID Δln doanh thu - nn5,0.04669849187814713
+C4 PSM-DID Δln lợi nhuận - ker,-0.01865068561305744
+C4 PSM-DID Δln doanh thu - ker,0.07882734023979082
+C4 PSM-DID Δln lợi nhuận - ipw,0.018065078890235342
+C4 PSM-DID Δln doanh thu - ipw,0.07807052585210106
+C4 PSM-DID Δln lợi nhuận - ker SE,0.1538724598641956
