@@ -1,0 +1,7 @@
+# Môi trường và tệp sinh ra khi cài đặt
+02_Cau_lenh/Python/.venv/
+__pycache__/
+*.pyc
+02_Cau_lenh/R/thu_vien/
+.Rhistory
+.RData

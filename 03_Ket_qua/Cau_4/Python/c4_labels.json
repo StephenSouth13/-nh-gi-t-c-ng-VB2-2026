@@ -1,0 +1,49 @@
+{
+ "LABEL": {
+  "internet": "Có thuê bao internet",
+  "gender": "Chủ/giám đốc là nam",
+  "location": "Thành phố ≥ 5 triệu dân",
+  "age": "Tuổi chủ/giám đốc (năm)",
+  "age_firm": "Tuổi doanh nghiệp (năm)",
+  "hh_firm": "Doanh nghiệp gia đình",
+  "main_road": "Tọa lạc tại đường lớn",
+  "port_rail": "Gần cảng biển/ga đường sắt",
+  "ln_size": "Logarit số lao động",
+  "diverse": "Đa dạng sản phẩm",
+  "advertise": "Có chi quảng cáo",
+  "edu": "Học vấn chủ/giám đốc (0–3)",
+  "new_equip": "Tỷ lệ thiết bị mới (%)",
+  "export": "Xuất khẩu trực tiếp",
+  "network": "Tham gia hiệp hội",
+  "ln_dsup": "Logarit khoảng cách đến nhà cung cấp",
+  "const": "Hằng số"
+ },
+ "COV_ALL": [
+  "internet",
+  "gender",
+  "location",
+  "age",
+  "age_firm",
+  "hh_firm",
+  "main_road",
+  "port_rail",
+  "ln_size",
+  "diverse",
+  "advertise",
+  "edu",
+  "new_equip",
+  "export",
+  "network",
+  "ln_dsup"
+ ],
+ "COV_PRE": [
+  "gender",
+  "age",
+  "edu",
+  "location",
+  "age_firm",
+  "hh_firm",
+  "main_road",
+  "port_rail"
+ ]
+}
