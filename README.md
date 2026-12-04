@@ -1,11 +1,10 @@
 # Đánh giá tác động VB2-2026 – Bài thi kết thúc học phần
 
-Sinh viên: Đào Duy Bảo (MSSV 33241026123). Thư mục này chứa đề, số liệu, câu lệnh R và Python, kết quả và bài nộp cho Câu 3 (Dự án bảo hiểm y tế, so khớp điểm xu hướng) và Câu 4 (Chương trình đào tạo ESG, khác biệt kép và PSM-DID).
+Tác giả: Quách Thành Long. Thư mục này chứa số liệu, câu lệnh R và Python, kết quả và bài nộp cho Câu 3 (Dự án bảo hiểm y tế, so khớp điểm xu hướng) và Câu 4 (Chương trình đào tạo ESG, khác biệt kép và PSM-DID).
 
 ## Cấu trúc thư mục
 
 ```
-00_De/                     Đề thi (PDF tải từ LMS)
 01_So_lieu/
   Cau_3/                   data_3_11.xls (sheet Q3, 6.390 hộ) và bản .xlsx
   Cau_4/                   data_4_11.xls (sheet Q4, 1.952 quan sát) và bản .xlsx
@@ -18,9 +17,8 @@ Sinh viên: Đào Duy Bảo (MSSV 33241026123). Thư mục này chứa đề, s�
   so_lieu_trong_bai.csv    Các con số chính đã đưa vào bài thi
   so_sanh_R_Python_bai.csv Bảng đối chiếu R – Python – bài thi
   kiem_tra_cheo_R.txt      Kết quả kiểm tra chéo bằng gói MatchIt
-04_Bai_nop/                Bài thi (PDF để nộp, DOCX để sửa)
+04_Bai_nop/                Bài làm (PDF và DOCX)
 05_Video_huong_dan/        Video hướng dẫn chạy bài trên VS Code
-Data/                      Số liệu gốc, giữ nguyên
 ```
 
 Mọi câu lệnh dùng đường dẫn tương đối tính từ thư mục gốc, nên có thể chép cả thư mục sang máy khác mà không phải sửa.
@@ -58,7 +56,7 @@ Các bước bootstrap mất vài phút; Câu 3 lâu nhất.
 
 ## Số liệu trong bài lấy từ đâu
 
-Mọi con số trong bảng của bài thi do bản Python (`cau3.py`, `cau4.py`) tạo ra. Bản R lặp lại cùng thuật toán để người học dùng R kiểm tra:
+Mọi con số trong bảng của bài làm do bản Python (`cau3.py`, `cau4.py`) tạo ra. Bản R lặp lại cùng thuật toán để người học dùng R kiểm tra:
 
 - ước lượng điểm (ATT, hệ số DID) và sai số chuẩn Abadie–Imbens, sai số chuẩn cụm trùng với Python;
 - sai số chuẩn bootstrap (hạt nhân, bán kính, IPW) chênh nhẹ vì R và Python dùng bộ sinh số ngẫu nhiên khác nhau;
@@ -69,3 +67,7 @@ Mọi con số trong bảng của bài thi do bản Python (`cau3.py`, `cau4.py`
 
 - Câu 3: so khớp hạt nhân cho ATT của bảo hiểm y tế lên ln(1 + chi tiêu y tế) bằng 0,211 (sai số chuẩn 0,071): hộ có bảo hiểm chi cho y tế nhiều hơn, không ít hơn.
 - Câu 4: hệ số DID hiệu ứng cố định của ln(1 + lợi nhuận) bằng −0,244 (sai số chuẩn 0,176, p = 0,166): không có bằng chứng chương trình làm tăng lợi nhuận hay doanh thu đến năm 2015.
+
+## Ghi chú
+
+Đề thi gốc (bản in từ LMS) không đưa vào kho này vì có thông tin tài khoản cá nhân. Thư mục `.venv`, `__pycache__` và `02_Cau_lenh/R/thu_vien` được tạo khi cài đặt và không đưa lên kho.
